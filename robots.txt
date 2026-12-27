@@ -30,4 +30,4 @@ Allow: /
 
 Sitemap: https://yangcheon.hprinter.co.kr/sitemap.xml
 
-#DaumWebMasterTool:288a7e484179f086d2d15397961cbda30c04efd93e5a39e00b243f0db12b9e61:tFsbpNcZkEJRqRenoF3lVg==
+#DaumWebMasterTool:0abc125a5b4a0170cd7ec33e3afd90e99be6ca3993451b202625de472b694b2d:tFsbpNcZkEJRqRenoF3lVg==
